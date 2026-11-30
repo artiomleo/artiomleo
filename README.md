@@ -1,6 +1,6 @@
 ### Hi, I'm Artiom 👋
 
-Senior frontend engineer at Insight. I mostly work in TypeScript, Vue and React,
+Senior software engineer at Insight. I mostly work in TypeScript, Vue and React,
 and these days a lot of it is AI: LLM features, RAG search, agents and MCP servers.
 
 - 🔭 Working on AI products and internal dev tools
